@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms tiddi_token_reentrancy_blocked
+#print axioms tiddi_token_underpaid_rejected
+#print axioms tiddi_token_zero_owner_rejected
+#print axioms tiddi_token_mint_preserves_cap
+#print axioms tiddi_token_mint_conserves_supply_diff
+end LeanVerify
